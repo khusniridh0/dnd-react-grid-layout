@@ -35,7 +35,7 @@ const data = {
             icon: Frame,
         },
         {
-            name: "Chat",
+            name: "Chart",
             url: "#",
             icon: PieChart,
         },

@@ -73,7 +73,7 @@ Stack ini **sepenuhnya kompatibel** dengan rancangan arsitektur di bawah dan **t
 
 ### 4️⃣ State Management
 
-* **Zustand / Redux Toolkit**
+* **Zustand**
 * Fungsi:
 
   * single source of truth
@@ -245,8 +245,41 @@ Tidak ada async layout recalculation.
 
 ---
 
-**Dokumen ini bisa dijadikan:**
+## Q&E
+1. State Management
+    - Zustand
 
-* pegangan implementasi
-* technical decision record (TDR)
-* bahan diskusi dengan klien
+2. Library Versions
+    - latest
+    - semua paket dnd
+
+3. Widget Types
+    - Grid
+    - Text
+    - Chart
+
+4. Sidebar sebagai Drag Source (src/components/dashbaord/nav-menus.jsx)
+    - NavMenu
+
+5. Canvas Area
+    - AppContent (src/components/dashbaord/app-content.jsx)
+
+6. Save & Load Format
+    - JSON
+    - file download
+    - file upload
+
+7. Initial State
+    - Mulai dari canvas kosong
+
+8. Panel Layout Type
+    - no table
+    - grid custom
+    - flex
+
+9. Nested Depth
+    - 50 level
+
+10. Resize Behavior
+    - Semua widgets bisa di resize
+    - Responsive (optional)

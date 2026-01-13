@@ -1,7 +1,11 @@
-export function AppContent({children}) {
+import { DroppableCanvas } from "@/components/canvas/droppable-canvas";
+import { LayoutControls } from "@/components/canvas/layout-controls";
+
+export function AppContent() {
     return (
-        <div>
-            {children}
-        </div>
+        <>
+            <LayoutControls />
+            <DroppableCanvas />
+        </>
     )
 }
