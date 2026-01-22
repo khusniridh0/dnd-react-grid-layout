@@ -10,8 +10,8 @@ export function DroppableCanvas() {
     <div
       ref={setNodeRef}
       className={`
-        w-full h-full min-h-screen
-        ${isOver ? 'bg-blue-50 border-2 border-blue-300 border-dashed' : ''}
+        w-full h-full border-1
+        ${isOver ? 'bg-blue-50 border-red-300 border-dashed' : ''}
         transition-colors
       `}
     >

@@ -125,8 +125,8 @@ export function LayoutCanvas() {
           onLayoutChange={handleLayoutChange}
           isDraggable={true}
           isResizable={true}
-          margin={[16, 16]}
-          containerPadding={[16, 16]}
+          // margin={[16, 16]}
+          // containerPadding={[16, 16]}
         >
           {layoutItems}
         </Responsive>

@@ -30,19 +30,22 @@ const data = {
     ],
     menus: [
         {
-            name: "Grid",
+            name: "Grid Panel",
             url: "#",
             icon: Frame,
+            component: 'Grid',
         },
         {
-            name: "Chart",
+            name: "Chart Bar",
             url: "#",
             icon: PieChart,
+            component: 'Chart',
         },
         {
-            name: "Text",
+            name: "Text Elemet",
             url: "#",
             icon: Text,
+            component: 'Text',
         },
     ],
 }
